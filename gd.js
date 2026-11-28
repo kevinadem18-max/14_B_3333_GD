@@ -22,7 +22,7 @@ const KeranjangBelanja = (function () {
         }
         return false;
       },
-      
+
       total() {
         return items.reduce((sum, item) => sum + item.harga * item.jumlah, 0);
       },
@@ -46,7 +46,6 @@ const KeranjangBelanja = (function () {
   };
 })();
 
-// ===== Kode pengujian (jangan diubah) =====
 const k1 = KeranjangBelanja.getInstance();
 k1.tambah("Buku", 50000, 2);
 k1.tambah("Pulpen", 5000, 3);
